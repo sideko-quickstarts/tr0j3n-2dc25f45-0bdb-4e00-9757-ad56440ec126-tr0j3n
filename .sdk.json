@@ -1,0 +1,113 @@
+{
+  "id": "f3ec53f7-87b8-446f-b214-d44b5b9e25da",
+  "tracked_paths": [
+    {
+      "editable": true,
+      "path": ".github/workflows/publish.yml"
+    },
+    {
+      "editable": true,
+      "path": ".github/workflows/run-tests.yml"
+    },
+    {
+      "editable": true,
+      "path": ".gitignore"
+    },
+    {
+      "editable": true,
+      "path": "pyproject.toml"
+    },
+    {
+      "editable": false,
+      "path": "tests/test_pet_client.py"
+    },
+    {
+      "editable": false,
+      "path": "tests/test_store_order_client.py"
+    },
+    {
+      "editable": true,
+      "path": "tr0j3n_py/README.md"
+    },
+    {
+      "editable": true,
+      "path": "tr0j3n_py/__init__.py"
+    },
+    {
+      "editable": true,
+      "path": "tr0j3n_py/client.py"
+    },
+    {
+      "editable": false,
+      "path": "tr0j3n_py/environment.py"
+    },
+    {
+      "editable": true,
+      "path": "tr0j3n_py/resources/pet/README.md"
+    },
+    {
+      "editable": true,
+      "path": "tr0j3n_py/resources/pet/__init__.py"
+    },
+    {
+      "editable": true,
+      "path": "tr0j3n_py/resources/pet/client.py"
+    },
+    {
+      "editable": true,
+      "path": "tr0j3n_py/resources/store/README.md"
+    },
+    {
+      "editable": true,
+      "path": "tr0j3n_py/resources/store/__init__.py"
+    },
+    {
+      "editable": true,
+      "path": "tr0j3n_py/resources/store/client.py"
+    },
+    {
+      "editable": true,
+      "path": "tr0j3n_py/resources/store/order/README.md"
+    },
+    {
+      "editable": true,
+      "path": "tr0j3n_py/resources/store/order/__init__.py"
+    },
+    {
+      "editable": true,
+      "path": "tr0j3n_py/resources/store/order/client.py"
+    },
+    {
+      "editable": true,
+      "path": "tr0j3n_py/types/models/__init__.py"
+    },
+    {
+      "editable": false,
+      "path": "tr0j3n_py/types/models/api_res.py"
+    },
+    {
+      "editable": false,
+      "path": "tr0j3n_py/types/models/order.py"
+    },
+    {
+      "editable": true,
+      "path": "tr0j3n_py/types/params/__init__.py"
+    },
+    {
+      "editable": false,
+      "path": "tr0j3n_py/types/params/category.py"
+    },
+    {
+      "editable": false,
+      "path": "tr0j3n_py/types/params/order.py"
+    },
+    {
+      "editable": false,
+      "path": "tr0j3n_py/types/params/pet.py"
+    },
+    {
+      "editable": false,
+      "path": "tr0j3n_py/types/params/tag.py"
+    }
+  ]
+}
